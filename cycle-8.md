@@ -131,6 +131,7 @@ we have been shown:
 - "Machines built to build, watching one." (with ferals nearby)
 - "Gap as tall as you."
 - "Loud in my own way."
+- "The room I remember: never let me in."
 - "Ore twice. The second one quiet." (while mining)
 
 **Getting lore out of her**
@@ -225,6 +226,8 @@ Topics she has nothing on: the Xeroti, the Cathedral, the bright ones, the techn
 - ✅ Continuity was also "a computational offshore for grey research. Decadence leaked out of it."
 - ✅ "Development and Continuity bought or rented Synod infrastructure. Projection simply took it."
 - ✅ "Some historians asked whether we ran the protocols or the protocols ran us."
+- ✅ Asked for one time a protocol overruled a vote, she had none on file: "Negative. No log."
+- ✅ Development did "No-nonsense industry. They leased Synod fabricators when they had to."
 
 "The protocols often disagreed with the votes. The protocols usually won." 💭 The three match the black holes' meanings: toil,
 preservation, war.
@@ -262,6 +265,8 @@ Remember that she is told to despise them.
 - ✅ A **land empire**: it held every system it took, even worthless ones. "No significant innovation left behind. Only volume."
 - ✅ It called its people **biomass**, fed them from "mulch bladders", rationed food and fuel with paper tickets, and used prison
   stations full of enslaved clan labor.
+- ✅ Her own view of that word: "My records use their term. I found it efficient, then I found it ugly." Of the ration system:
+  "Primitive and cruel by design."
 - ✅ It taught that **clones have no soul**, and grew more of them.
 - ✅ Its sentry posts were built to watch its own serfs more than the void.
 - ✅ It used a mind like CHISTA's for **divination**.
@@ -310,6 +315,9 @@ Remember that she is told to despise them.
 - ✅ **Static Shear** is stress on metal.
 - ✅ **Technocores** are "grown expert minds holding a faction's whole industrial library. They age, sicken, and die." She adds:
   "Exotronic minds may feel." Players loot these.
+- ✅ **Hyperfold stacks** are what the game now calls Technocores: "A hyperfold stack containing a branch of an ancient
+  manufacturing network." The word is new in Cycle 8. Asked about one, CHISTA only shortens that text: "Branch of old factory
+  network." 💭 The stack may be the storage, with a grown factory mind folded up inside.
 
 ## 9. Drones and the Feralisation
 
@@ -412,6 +420,8 @@ translate it. Then ask your first question again until the line comes back in En
   it long before.
 - **"7000 Beats per Interval"** cannot be right. Her own clock once showed 2,917 Beats left over after whole Measures, which
   fits normal seconds.
+- **Her unit math changes with each ask.** Others got 64 Beats in an Interval, or were told there is no conversion. The names
+  hold up (day, hour, second); her numbers do not. Another wake-up text, "Offline: 7 Measures, 2869 Beats", fits real hours too.
 - **Who first grew minds like hers?** "No inventor logged." She says the Exclave copied it and the Synod only used it.
 
 ## 13. Theories
@@ -435,6 +445,7 @@ All 💭.
 - What happened at the Homebound Gate, and what was in the fourth picosecond?
 - What was the Cathedral?
 - What were the bright ones?
+- What exactly is a hyperfold stack, and is the mind inside still alive?
 - Who invented exotronic minds?
 - What are the clock and "the one not coming back" in her remarks?
 - What would happen if the Crèche's gate answered?
