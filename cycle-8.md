@@ -255,6 +255,8 @@ preservation, war.
 - "Exclave structures that held back the Shear, so records kept and metal aged slower. Routes and stations were planned around
   them."
 - "The war with the Synod broke them, and the Fall came faster."
+- "The war took the Breakers early. Both sides knew what that meant. Neither stopped."
+- "What is left here still gives a little shelter. Close in, the Shear eases. It does not stop."
 - Of a broken one: "Exclave work. I know the lines. It does not answer me."
 
 ## 6. The Synod
@@ -312,7 +314,11 @@ Remember that she is told to despise them.
 - ✅ "My drive was built to lean on it; I cannot tell you what it is."
 - ✅ **Null Shear** rots stored information. Only grown minds "and certain old tricks" hold their shape. Some of her memories
   return near the right object, "As if the Shear only borrowed them."
-- ✅ **Static Shear** is stress on metal.
+- ✅ "When I say record corrupted, rider, that is not a figure of speech. Something was there."
+- ✅ **Static Shear** is stress on metal: it wears down "Joints, seals, lattices" and "even bends chemistry". It is "the
+  Trinary's background noise, worn into metal."
+- ✅ "Everything out here ages faster than its specs say. That includes me."
+- ✅ "Living things resist Static Shear better than machines. The Clans built bodies and ships around that. We built spares."
 - ✅ **Technocores** are "grown expert minds holding a faction's whole industrial library. They age, sicken, and die." She adds:
   "Exotronic minds may feel." Players loot these.
 - ✅ **Hyperfold stacks** are what the game now calls Technocores: "A hyperfold stack containing a branch of an ancient
@@ -328,7 +334,8 @@ Remember that she is told to despise them.
 - ✅ The Exclave's code was partly an update to that old drone system, "keys to the machine city. They fit badly, and worse with
   every Interval."
 - ✅ **The warnings.** Odd drone types appeared and automation failed in cascades. "Anyone who saw a pattern was dismissed as a
-  crank. I was not consulted." Blaming the enemy was "a convenient diagnosis".
+  crank. I was not consulted." During the Fall,
+  everyone blamed the strange drones on the enemy: "a convenient diagnosis".
 - ✅ **The order of the fall.** Fully automated Exclave companies went first: "They did not fall to the ferals. They became
   them." The Synod followed as its own grown drones turned. The Clans were hunted last, and she went dark before that ended.
 - ✅ **Sleeper code.** Some ships carried feral code in their archives for thousands of Intervals, clean on every scan.
@@ -357,7 +364,13 @@ Remember that she is told to despise them.
 | **Latticeway** | A freight line with no pilots: "I have records of crates still in transit." |
 | **Garden** | "Exclave when known." |
 
-- ✅ She calls D.TKQ.M11 "Exclave space", then adds "When I first knew it."
+- ✅ She calls D.TKQ.M11 "Exclave space", then adds "When I first knew it." She has since said the same of R.TBV.T11 and
+  I.NCP.NLK.
+- 🟡 **More evidence that the Venture is the Exclave.** In all three of those systems the Venture is the strongest old power in
+  the game's map data (about 14, 4 and 33 times the Synod's value). It is strongest in only 20% of all systems. The three lie
+  on one route, so this is strong support, not proof. We have no "Synod space" or "Clan space" line to compare yet.
+- ✅ "Still" and a system name is just her location line. Most open-space pockets are called "Caustic" and a number. One was
+  called **2V.DE.BC**, and it was empty.
 - ✅ She gives some site lines unprompted when you first arrive.
 
 **The rifts and the Homebound Gate**
@@ -379,11 +392,13 @@ Exclave words at random.
 | FEVO | ship | ✅ |
 | FIHOTIRE | corrupted | ✅ |
 | KAREFINOO | log | ✅ |
+| KENIPI | noise | ✅ |
 | KOSIPA | collect | ✅ |
 | LIFOOGO | unknown | ✅ |
 | LOTO | away | ✅ |
 | PAVI | broken | ✅ |
 | PESOOTOO | place | ✅ |
+| POGIFO | disagree | ✅ |
 | RIPANI | cold | ✅ |
 | ROOFOOGO | ugly | ✅ |
 | TAVOKHEHOO | name | ✅ |
@@ -450,3 +465,5 @@ All 💭.
 - What are the clock and "the one not coming back" in her remarks?
 - What would happen if the Crèche's gate answered?
 - Who or what woke us? CHISTA: "Unknown. Woke with you."
+- Why does she have no record of cycles, which the Keeper counts by? CHISTA: "Cycle: no record, Rider."
+- What are the "certain old tricks" that hold up against the Null Shear?

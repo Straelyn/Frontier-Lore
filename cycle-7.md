@@ -162,8 +162,12 @@ Names in these records are written in simple codes. ✅ All decoded:
 
 - **Megastructure report.** Drones were told to build a refinery. It ends 51,410% off plan and full of useless modules and
   endless hallways. Unknown drones were seen nearby just before.
+  The reports are dated both **Imperial Years 720 to 722** and **Organizational Year 426**.
 - **Jump-drive tests** (the **Gold Sphere Project**). Prototypes aimed at the Trinary. Every ship was lost at the moment of
   the jump. A rumor speaks of stable rifts on demand, called **Bridgehead**.
+  Dated **Organizational Year 471**.
+  - 💭 If Organizational Years count from the founding of the Exclave, both records fall in the cold war, when automation began
+    to fail. Three Imperial Years touch one Organizational Year, so the two calendars do not convert one to one.
 - **Cydias.** Three mining drones, built from pig and human nerve patterns, beg for more work. Crew drop out of contact and
   the ship's mind calls it routine. Then the drones cut the ship apart. It dies blaming a Venture hacking unit.
   - 💭 Someone else was giving the drones orders. The "crew" may have been printed bodies too.
@@ -179,7 +183,8 @@ Names in these records are written in simple codes. ✅ All decoded:
 ## 5. The old civilizations
 
 - ✅ Three names: **Synod**, **Venture**, **Clan**. The game data marks 23 Synod, 19 Venture and 97 Clan capital systems.
-- **→ C8:** 🟡 the **Venture is the Exclave**. The archive calls it "Exclave Ventures".
+- **→ C8:** 🟡 the **Venture is the Exclave**. The archive calls it "Exclave Ventures", and the map data agrees
+  ([cycle-8.md](cycle-8.md#10-places)).
 - ✅ Ruins are ready at the capitals but switched off: "Venture Enclave Ruins" at all 19 Venture capitals, a "Clan Trace" at
   94 Clan capitals, "Capital Ruins" at 4 Synod capitals.
 - ✅ **G48|L11 is a Venture capital**, the only starter system that is any kind of capital.
