@@ -321,7 +321,7 @@ found and uploaded.
 - ✅ The **Stride** and **Carom**, two ships from earlier cycles, split across the ten shattered slices.
 - ✅ The **RASP**, a ship shown on 23 November and again on 1 December.
 - ✅ Four slices (7TP, 8GG, 9P3, B1L) lead to one system, **A.CXC.4XF**, from the whole galaxy down to its own map. A visit on
-  5 December found nothing, and a developer then said the slice event was closed.
+  5 December found nothing. A player then said the slice event was closed, but that is unconfirmed.
 
 ![One slice's map label: I.SKC.B6G](images/slice_9P3_label_top.png)
 
