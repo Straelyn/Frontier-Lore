@@ -236,7 +236,7 @@ preservation, war.
 
 | Firm | Known for |
 |---|---|
-| Regicide | Crewless strike fleets. "If they still fly, they fly for no one." |
+| Regicide | Raiders who hit Synod and Clan trade. "Other Exclave firms called it piracy. Regicide called it market share." |
 | Eyrie | Engines that touch the Stillness, crude extraction, ships named after birds. Sold engines to the Clans too |
 | Far Reach | Automated shipyards, shuttles to warships |
 | Petrichor | Extraction, then terraforming |
@@ -347,7 +347,8 @@ Remember that she is told to despise them.
 - ✅ **Conservators** have "No maker's mark on their hulls. Every faction leased them. Every faction denied it."
 - ✅ A new ambush: a **Caird** "held in standby" that hangs in the wreckage "like any other dead hull until an alarm calls it
   back".
-- ✅ **Regicide's** empty fleets may still be out there.
+- ✅ **Empty fleets** may still be out there: "Autonomous strike groups: whole fleets with no crew." "If they still fly, they fly
+  for no one." She does not say which company they belonged to.
 
 ## 10. Places
 
