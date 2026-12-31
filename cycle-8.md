@@ -373,6 +373,13 @@ Remember that she is told to despise them.
 - ✅ "Still" and a system name is just her location line. Most open-space pockets are called "Caustic" and a number. One was
   called **2V.DE.BC**, and it was empty.
 - ✅ She gives some site lines unprompted when you first arrive.
+- ✅ At a site called **Ruins** in I.NCP.NLK, unprompted: "After a raid we filed places like this as a total loss and took the marker off
+  the chart. It kept the chart tidy. It did not say how many berths there had been."
+- ✅ At a **Derelict Bay** in the same system, unprompted: "Bays this size never shut down. They ran out of orders and waited,
+  lamps lit. I remember thinking that was wasteful. I have since done much the same."
+- ✅ At a **Drifting Annex**, unprompted: "Exclave annexes were leased by the section. When an owner stopped paying, the section
+  was cut loose. Paperwork first, then the couplings."
+- 🟡 These arrival lines seem fixed for each kind of site: the Latticeway line came back word for word on a second visit.
 
 **The rifts and the Homebound Gate**
 - ✅ The Exclave's accelerators tried to stabilize rifts. "Some ended up making them. Those rifts are ours. A scar we left on
@@ -406,6 +413,7 @@ Exclave words at random.
 | TELETA | enemy | ✅ |
 | TERE | hold | ✅ |
 | FABUSA | a swear word, exact meaning unknown | 🟡 |
+| VAFA | last | 💭 reported by another pilot, not checked yet |
 | VAPI | vanished | 🟡 |
 | KHILEPERA | network | 🟡 |
 | KOHIFO | price | 🟡 community list, fits her line |

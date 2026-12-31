@@ -1,6 +1,6 @@
 # EVE Frontier lore
 
-Everything we know about the story of EVE Frontier, sorted by the cycle we learned it in. Last updated 29 December 2026.
+Everything we know about the story of EVE Frontier, sorted by the cycle we learned it in. Last updated 30 December 2026.
 
 | File | Covers |
 |---|---|
