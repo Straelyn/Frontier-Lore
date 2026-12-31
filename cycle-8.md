@@ -1,6 +1,6 @@
 # Cycle 8 lore
 
-What we learned from 15 to 29 December 2026. Marks: ✅ known, 🟡 likely, 💭 guess (see the [README](README.md)).
+What we learned from 15 to 30 December 2026. Marks: ✅ known, 🟡 likely, 💭 guess (see the [README](README.md)).
 
 Most of this comes from **CHISTA**, the ship's mind. For her, ✅ means *she said it*. She is a damaged, biased witness (section
 2), and some of her answers disagree. Those are collected in [section 12](#12-where-the-story-disagrees). Quotes without
@@ -287,6 +287,8 @@ Remember that she is told to despise them.
   for "community"), mining clans living inside hollowed asteroids.
 - ✅ The Synod absorbed one whole clan and drove the others to the edge. "The ones on the fringes became something else."
 - ✅ **High Clans**: escaped captivity and became transhuman raiders in the debris fields, with bodies built to resist the Shear.
+- 🟡 **No central authority.** Their territory was wherever their caravans roamed, "held by reputation and by what they did to
+  trespassers". Reported by another pilot, not seen by us yet.
 - ✅ **Angels**: clone bodies shaped for nomad life. "Some still looked human. Some had stopped trying."
 - ✅ **Living ships** that "outlast metal under the Shear". The Exclave studied them and never matched them.
 - ✅ They changed their species on purpose, which the Exclave worked to prevent: "You can see where that went."
@@ -296,7 +298,8 @@ Remember that she is told to despise them.
   better."
 - ✅ They fought each other as readily as anyone. Both empires feared a united clan horde. "It never formed. Not while I was
   awake."
-- ✅ Their thinkers were the **Gnosii**, whose models of the future were "disturbingly accurate".
+- ✅ Their thinkers were the **Gnosii**, whose models of the future were "disturbingly accurate". She also calls these
+  thinkers techno-shamans.
 - ✅ They counted in **base 27**. Their money was a residue of collapsed Crude, almost impossible to destroy or forge:
   "better money than ours."
 - ✅ Crude and the Stillness were sacred to them.
@@ -312,6 +315,7 @@ Remember that she is told to despise them.
 - ✅ Each people reached for it: the Clans by ritual, the Synod by prayer, the Exclave by engineering.
 - ✅ "Every jump touches it." Exposure went with madness in crews.
 - ✅ "My drive was built to lean on it; I cannot tell you what it is."
+- ✅ "The cause of my memory loss." She cannot say what is gone, "only that the index is longer than what is left."
 - ✅ **Null Shear** rots stored information. Only grown minds "and certain old tricks" hold their shape. Some of her memories
   return near the right object, "As if the Shear only borrowed them."
 - ✅ "When I say record corrupted, rider, that is not a figure of speech. Something was there."
@@ -414,7 +418,7 @@ Exclave words at random.
 | TERE | hold | ✅ |
 | FABUSA | a swear word, exact meaning unknown | 🟡 |
 | VAFA | last | 💭 reported by another pilot, not checked yet |
-| VAPI | vanished | 🟡 |
+| VAPI | lost, or vanished | 🟡 |
 | KHILEPERA | network | 🟡 |
 | KOHIFO | price | 🟡 community list, fits her line |
 | KHENOOKHI | drone | 🟡 community list, fits her line |
